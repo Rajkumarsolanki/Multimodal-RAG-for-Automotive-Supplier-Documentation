@@ -244,17 +244,6 @@ Required filenames:
 
 Suggested capture commands are documented in `screenshots/README.md`.
 
-Before final submission, replace this placeholder section with embedded images such as:
-
-```markdown
-![Swagger UI](screenshots/01_swagger_ui.png)
-![Ingest Success](screenshots/02_ingest_success.png)
-![Text Query](screenshots/03_query_text.png)
-![Table Query](screenshots/04_query_table.png)
-![Image Query](screenshots/05_query_image.png)
-![Health Endpoint](screenshots/06_health_endpoint.png)
-```
-
 ---
 
 ## Limitations & Future Work
@@ -273,10 +262,5 @@ Before final submission, replace this placeholder section with embedded images s
 - Add reranking to improve precision for long documents.
 - Add document-level filtering so queries can be restricted to the latest uploaded file.
 - Add evaluation scripts for retrieval recall and faithfulness.
-- Add Docker support and automated tests for easier reproducibility.
 
 ---
-
-## How to Capture the Required Screenshots
-
-See `screenshots/README.md` for the exact Windows commands and screenshot mapping.
